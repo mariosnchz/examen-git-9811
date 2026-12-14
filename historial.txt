@@ -1,0 +1,20 @@
+*   b0fab90 (HEAD -> main, origin/main, origin/HEAD) conflicto resuelto
+|\  
+| * 076fdfb Update contact email address in contacto.html
+* | 43c1a2f conflicto
+|/  
+*   627a84c Resolver el conflicto del eslogan
+|\  
+| * 80ef168 eslogan
+* | 79b041b cambio
+|/  
+* 13162bc (tag: help, tag: 1.0) Closes #2
+*   c2920f3 Merge pull request #1 from mariosnchz/novedades
+|\  
+| * f1c3aed (origin/novedades) Añadir la próxima ruta
+|/  
+* e14dc4d Ignorar los temporales
+* 6695038 Añadir la web del club 9811
+* 3d988bc readme
+* b5f89c2 Initial commit
+
